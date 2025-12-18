@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Courses Page</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #f68b2c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-img {
+  width: 25px;
+  cursor: pointer;
+}
+
+.signin {
+  background: black;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#000;
+  color:#fff;
+}
+
+.container{
+  max-width:100%;
+  margin:auto;
+  padding:40px 20px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.chefs{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.chef-card{
+  background:#111;
+  border-radius:15px;
+  overflow:hidden;
+  text-align:center;
+}
+
+.chef-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.chef-info{
+  padding:15px;
+}
+
+.tag{
+  background:#f4b400;
+  color:#000;
+  padding:5px 10px;
+  border-radius:20px;
+  display:inline-block;
+  font-size:12px;
+  margin-top:10px;
+}
+
+.chef-detail{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:30px;
+  margin-top:60px;
+}
+
+.chef-detail img{
+  width:100%;
+  border-radius:15px;
+}
+
+.about{
+  line-height:1.6;
+  color:#ccc;
+}
+
+.filter{
+  background:#b47a3c;
+  padding:20px;
+  border-radius:15px;
+}
+
+.filter button{
+  width:100%;
+  padding:10px;
+  border:none;
+  margin-bottom:10px;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+.style{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:30px;
+  margin-top:60px;
+}
+
+.style ul{
+  margin-left:20px;
+  margin-bottom:15px;
+}
+
+.style img{
+  width:50%;
+  border-radius:15px;
+  margin-bottom:15px;
+}
+
+.dishes{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,2fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.dish-card{
+  background:#fff;
+  color:#000;
+  border-radius:15px;
+  padding:20px;
+}
+
+.dish-card h4{
+  margin-bottom:10px;
+}
+
+.dish-card img{
+  width:100%;
+  border-radius:10px;
+  margin-top:10px;
+}
+
+.footer{
+  background:#f6a45c;
+  display:flex;
+  justify-content:space-around;
+  align-items:flex-start;
+  padding:40px 60px;
+  border-radius:25px 25px 0 0;
+  color:white;
+}
+
+.footer-logo img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+}
+NS */
+.footer-col{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.footer-col h4{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.footer-col a{
+  text-decoration:none;
+  color:white;
+  font-size:14px;
+}
+
+.footer-col p{
+  font-size:14px;
+}
+
+
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo1.png" alt="Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="blogs.html">Blogs</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+    <i class="fa -solid fa-user"></i>
+    <a href="signin.html"><button class="signin">Sign In</button></a>
+  </div>
+</nav>
+
+<div class="container">
+
+<h2>Trained Chefs</h2>
+
+<div class="chefs">
+  <div class="chef-card">
+    <img src="cr1.png">
+    <div class="chef-info">
+      <h4>Chef Selvakumar</h4>
+      <p>Indian Cooking</p>
+      <span class="tag">★ 4.8</span>
+    </div>
+  </div>
+
+  <div class="chef-card">
+    <img src="cr2.png">
+    <div class="chef-info">
+      <h4>Chef Ramesh</h4>
+      <p>Italian Cooking</p>
+      <span class="tag">★ 4.5</span>
+    </div>
+  </div>
+
+  <div class="chef-card">
+    <img src="cr3.png">
+    <div class="chef-info">
+      <h4>Chef Suresh</h4>
+      <p>Chinese / Asian</p>
+      <span class="tag">★ 4.6</span>
+    </div>
+  </div>
+
+  <div class="chef-card">
+    <img src="cr4.png">
+    <div class="chef-info">
+      <h4>Chef Wilson</h4>
+      <p>Continental</p>
+      <span class="tag">★ 4.4</span>
+    </div>
+  </div>
+</div>
+
+<div class="chef-detail">
+  <div>
+    <h3>Indian Chef: Selvakumar</h3><br>
+    <p class="about">
+      Chef Selvakumar is a professional chef with over 8+ years of experience
+      in multi-cuisine kitchens. He specializes in authentic Indian cooking,
+      efficient kitchen management, traditional methods and modern fusion styles.
+    </p>
+  </div>
+
+  <div class="filter">
+    <button>Indian Chef</button>
+    <button>North Indian</button>
+    <button>Chinese Chef</button>
+    <button>Continental</button>
+    <button>Mexican Chef</button>
+  </div>
+</div>
+
+<div class="style">
+  <div>
+    <h3>Style Of Cooking By Chef Selvakumar</h3><br>
+
+    <strong>Dry Heat Cooking</strong>
+    <ul>
+      <li>Grilling</li><li>Roasting</li><li>Baking</li>
+    </ul>
+
+    <strong>Moist Heat Cooking</strong>
+    <ul>
+      <li>Boiling</li><li>Steaming</li><li>Stewing</li>
+    </ul>
+
+    <strong>Frying Techniques</strong>
+    <ul>
+      <li>Deep Frying</li><li>Shallow Frying</li>
+    </ul>
+
+    <strong>Fusion & Modern Twists</strong>
+    <ul>
+      <li>Traditional + International styles</li>
+      <li>Modern plating</li>
+    </ul>
+      <li>Grilling</li><li>Roasting</li><li>Baking</li>
+    </ul>
+
+    <strong>Moist Heat Cooking</strong>
+    <ul>
+      <li>Boiling</li><li>Steaming</li><li>Stewing</li>
+    </ul>
+
+    <strong>Frying Techniques</strong>
+    <ul>
+      <li>Deep Frying</li><li>Shallow Frying</li>
+    </ul>
+
+    <strong>Fusion & Modern Twists</strong>
+    <ul>
+      <li>Traditional + International styles</li>
+      <li>Modern plating</li>
+    </ul>
+  </div>
+
+  <div>
+    <img src="Rectangle 114.png">
+    <img src="Rectangle 115.png">
+    <img src="Rectangle 116.png">
+  </div>
+</div>
+
+<h2 style="margin-top:60px;">Popular Dishes</h2>
+
+<div class="dishes">
+  <div class="dish-card">
+    <h4>Breakfast & Snacks</h4>
+    <p>Idli, Dosa, Vada, Pongal</p>
+    <img src="Rectangle 117.png">
+  </div>
+
+  <div class="dish-card">
+    <h4>Main Course – Veg</h4>
+    <p>Paneer Butter Masala, Veg Curry</p>
+    <img src="Rectangle 124.png">
+  </div>
+
+  <div class="dish-card">
+    <h4>Main Course – Non Veg</h4>
+    <p>Butter Chicken, Fish Curry</p>
+    <img src="Rectangle 125.png">
+  </div>
+
+  <div class="dish-card">
+    <h4>Desserts & Sweets</h4>
+    <p>Gulab Jamun, Rasmalai</p>
+    <img src="Rectangle 126.png">
+  </div>
+
+  <div class="dish-card">
+    <h4>Desserts & Sweets</h4>
+    <p>Gulab Jamun, Rasmalai</p>
+    <img src="Rectangle 127.png">
+  </div>
+
+  <div class="dish-card">
+    <h4>Desserts & Sweets</h4>
+    <p>Gulab Jamun, Rasmalai</p>
+    <img src="Rectangle 128.png">
+  </div>
+</div>
+
+</div>
+
+<footer class="footer">
+
+  <div class="footer-logo">
+    <img src="logo1.png" alt="My Cooking My Style">
+  </div>
+
+  <div class="footer-col">
+    <h4>Quick Links</h4>
+    <a href="#">Home</a><br>
+    <a href="#">About Us</a><br>
+    <a href="#">Explore Classes</a><br>
+    <a href="#">Pricing</a><br>
+    <a href="#">Testimonials</a><br>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Support</h4>
+    <a href="#">FAQs</a><br>
+    <a href="#">Help Center</a><br>
+    <a href="#">Terms & Conditions</a><br>
+    <a href="#">Privacy Policy</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Get in Touch</h4>
+    <p>Chennai, Guindy</p>
+    <p>+91 38948 27403</p>
+    <p>Nazer003@gmail.com</p>
+  </div>
+
+</footer>
+
+</body>
+</html>

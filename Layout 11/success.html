@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Success Page</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #f68b2c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-img {
+  width: 25px;
+  cursor: pointer;
+}
+
+.signin {
+  background: black;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+.page{
+  background:#000;
+  color:#fff;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.wrapper{
+  width:100%;
+  max-width:900px;
+  text-align:center;
+  padding:20px;
+}
+h1{
+  font-size:34px;
+  margin-bottom:10px;
+}
+.subtext{
+  color:#cfcfcf;
+  font-size:16px;
+  margin-bottom:35px;
+}
+.plan-title{
+  font-size:20px;
+  margin-bottom:15px;
+}
+.plan-card{
+  background:linear-gradient(90deg,#1e90ff,#a855f7,#d946ef);
+  border-radius:18px;
+  padding:30px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin:0 auto 35px;
+}
+.plan-left{
+  font-size:26px;
+  font-weight:bold;
+}
+.plan-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:22px;
+  font-weight:bold;
+}
+.check{
+  width:26px;
+  height:26px;
+  border-radius:50%;
+  background:#1e40af;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:16px;
+}
+
+
+
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo1.png" alt="Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="blogs.html">Blogs</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+    <i class="fa -solid fa-user"></i>
+    <a href="signin.html"><button class="signin">Sign In</button></a>
+  </div>
+</nav>
+
+
+<div class="page">
+  <div class="wrapper">
+
+    <h1>Payment Successful</h1>
+
+    <p class="subtext">
+      We’ve received your payment. A confirmation receipt has been sent
+      to your registered email.
+    </p>
+
+    <p class="plan-title">Your Plan Is On:</p>
+
+    <div class="plan-card">
+      <div class="plan-left">
+        Monthly Plan_ ₹1,499 / $19
+      </div>
+      <div class="plan-right">
+        <div class="check">✓</div>
+        <span>Premium</span>
+      </div>
+    </div>
+
+    <p class="footer-text">
+      Your Payment Confirmation was send to Your Email
+    </p>
+
+  </div>
+</div>

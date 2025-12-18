@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home Page</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #f68b2c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-img {
+  width: 25px;
+  cursor: pointer;
+}
+
+.signin {
+  background: black;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+.hero {
+  height: 75vh;
+  background: url("hero.jfif")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 45px 12px 15px;
+  border-radius: 25px;
+  border: none;
+}
+
+.search-icon {
+  width: 20px;
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hero p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.browse-btn {
+  background: #f6a45c;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.ans{
+  background: black;
+  color: white;
+  display: flex;
+  justify-content:space-around ;
+  padding: 30px 0;
+  text-decoration: none;
+  text-align: center;
+}
+.ans img{
+  width: 50px;
+  margin-bottom: 10px;
+}
+.features {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px 0;
+}
+
+.feature {
+  text-align: center;
+}
+
+.feature img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  background: black;
+  color: white;
+}
+
+.about {
+  text-align: center;
+  padding: 40px 15%;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.about span {
+  color: #ff9f43;
+  font-weight: bold;
+}
+
+.image-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.image-row img {
+  width: 220px;
+  height: 160px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.banner {
+  margin: 40px 0;
+  background: url("banner.png") center/cover no-repeat;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner h2 {
+  background: rgba(0,0,0,0.6);
+  padding: 15px 25px;
+  border-radius: 10px;
+}
+
+.classes {
+  padding: 30px 60px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  cursor: pointer;
+}
+
+.top-bar button {
+  background: #f6a45c;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: #ffe9d6;
+  color: black;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h4 {
+  margin: 10px 0 5px;
+}
+
+.price {
+  float: right;
+  color: #ff6b00;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.card-footer {
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+html{
+  background:black;
+  color:white;
+}
+
+.get-classes{
+  position:relative;
+  text-align:center;
+  margin:40px;
+}
+
+.bg-img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  filter:grayscale(100%);
+}
+
+.overlay-content{
+  position:absolute;
+  top:20%;
+  left:10%;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.overlay-content h2{
+  font-size:28px;
+}
+
+.blue{color:#2bb0ff;}
+.red{color:#ff4d4d;}
+
+.all-btn{
+  background:#f6a45c;
+  border:none;
+  padding:8px 15px;
+  color:white;
+  border-radius:5px;
+}
+
+.steps-box{
+  background:#ffe3cf;
+  display:flex;
+  justify-content:space-around;
+  padding:20px;
+  border-radius:20px;
+  width:70%;
+  margin:-40px auto 0;
+  color:black;
+}
+
+.step img{
+  width:40px;
+  margin-bottom:5px;
+}
+
+.how-it-works{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:60px;
+}
+
+.work-card{
+  background:#ffe9d6;
+  color:black;
+  width:260px;
+  padding:15px;
+  border-radius:15px;
+}
+
+.work-card img{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.plans{
+  position:relative;
+  margin:40px;
+}
+
+.plan-bg{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+.plan-box{
+  background:#ffe3cf;
+  display:flex;
+  justify-content:space-around;
+  padding:20px;
+  border-radius:20px;
+  width:70%;
+  margin:-50px auto 0;
+  color:black;
+}
+
+.plan img{
+  width:40px;
+  margin-bottom:10px;
+}
+
+.testimonial{
+  background:white;
+  color:black;
+  margin:60px auto;
+  padding:30px;
+  width:70%;
+  border-radius:15px;
+  text-align:center;
+}
+
+.users{
+  margin-top:15px;
+}
+
+.users img{
+  width:35px;
+  height:35px;
+  border-radius:50%;
+  margin:0 5px;
+}
+
+.footer{
+  background:#f6a45c;
+  display:flex;
+  justify-content:space-around;
+  align-items:flex-start;
+  padding:40px 60px;
+  border-radius:25px 25px 0 0;
+  color:white;
+}
+
+.footer-logo img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+}
+NS */
+.footer-col{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.footer-col h4{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.footer-col a{
+  text-decoration:none;
+  color:white;
+  font-size:14px;
+}
+
+.footer-col p{
+  font-size:14px;
+}
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo1.png" alt="Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="blogs.html">Blogs</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa -solid fa-user"></i>
+    <a href="signin.html"><button class="signin">Sign In</button></a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>The Best Food <br> For The Best <br> Moments</h1>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search For">
+      <i class="fa fa-search"></i>
+    </div>
+
+    <p>
+      Join interactive online cooking classes and learn delicious recipes
+      from expert chefs in the comfort of your kitchen.
+    </p>
+
+    <a href="plan.html"><button class="browse-btn">Browse Classes</button></a>
+  </div>
+</section>
+
+<section class="features">
+
+  <div class="feature">
+    <img src="h1.png">
+    <p>Registered User</p>
+  </div>
+
+  <div class="feature">
+    <img src="h2.png">
+    <p>Food Recipes</p>
+  </div>
+
+  <div class="feature">
+    <img src="h3.png">
+    <p>Year of Experience</p>
+  </div>
+
+  <a href="chef.html" class="ans">
+    <img src="h5.png">
+    <p>Professional Chef</p>
+  </a>
+
+</section>
+
+<section class="about">
+  <p>
+    At <span>My Cooking My Style</span>, we believe cooking should be fun, easy,
+    and accessible to everyone. Whether you're a beginner or a seasoned foodie,
+    our online classes are designed to help you master techniques, explore world
+    cuisines, and create dishes you'll be proud of.
+  </p>
+</section>
+
+<section class="image-row">
+  <img src="img1.png">
+  <img src="img2.png">
+  <img src="img3.png">
+  <img src="img4.png">
+</section>
+
+<section class="banner">
+  <h2>You Will Find Happiness And Food Here</h2>
+</section>
+
+<section class="classes">
+
+  <div class="top-bar">
+    <h3>Popular Classes</h3>
+    <a href="class.html"><button>View All Classes</button></a>
+  </div>
+
+  <div class="card-grid">
+
+    <div class="card">
+      <img src="crd1.png">
+      <h4>Italian Pasta Perfection</h4>
+      <span class="price">$200</span>
+      <p>Fresh handmade pasta & sauces</p>
+      <div class="card-footer">
+        <span>Chef Alan • Online Class</span>
+        <span>⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="crd2.png">
+      <h4>Sushi Rolling Mastery</h4>
+      <span class="price">$200</span>
+      <p>Learn authentic Japanese techniques</p>
+      <div class="card-footer">
+        <span>Chef Alan • Online Class</span>
+        <span>⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="crd3.png">
+      <h4>Baking Basics</h4>
+      <span class="price">$200</span>
+      <p>Cakes, pastries & desserts</p>
+      <div class="card-footer">
+        <span>Chef Alan • Online Class</span>
+        <span>⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="crd4.png">
+      <h4>Healthy Meals Made Easy</h4>
+      <span class="price">$200</span>
+      <p>Quick, balanced & delicious</p>
+      <div class="card-footer">
+        <span>Chef Alan • Online Class</span>
+        <span>⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="crd5.png">
+      <h4>Indian Spices & Curries</h4>
+      <span class="price">$200</span>
+      <p>Unlock aromatic flavours</p>
+      <div class="card-footer">
+        <span>Chef Alan • Online Class</span>
+        <span>⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="crd6.png">
+      <h4>Mediterranean Delights</h4>
+      <span class="price">$200</span>
+      <p>Fresh & vibrant dishes</p>
+      <div class="card-footer">
+        <span>Chef Alan • Online Class</span>
+        <span>⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="get-classes">
+  <img src="h2.png" class="bg-img">
+
+  <div class="overlay-content">
+    <h2>
+      <span class="blue">Get Your Classes</span>
+      <span class="red">Right Now</span>
+    </h2>
+    <button class="all-btn">All Courses</button>
+  </div>
+<br><br>
+  <div class="steps-box">
+    <div class="step">
+      <img src="a1.png">
+      <p>Find Your Courses</p>
+    </div>
+    <div class="step">
+      <img src="a2.png">
+      <p>Learn Online</p>
+    </div>
+    <div class="step">
+      <img src="a3.png">
+      <p>Make Your Food</p>
+    </div>
+  </div>
+</section>
+
+<section class="how-it-works">
+  <div class="work-card">
+    <img src="class1.png">
+    <h4>Choose Your Class</h4>
+    <p>Select from a wide range of cuisines and skills</p>
+    <span>⭐⭐⭐⭐⭐</span>
+  </div>
+
+  <div class="work-card">
+    <img src="class2.png">
+    <h4>Join Live or Watch Anytime</h4>
+    <p>Learn in real-time or access recordings later</p>
+    <span>⭐⭐⭐⭐⭐</span>
+  </div>
+
+  <div class="work-card">
+    <img src="class3.png">
+    <h4>Cook Along & Practice</h4>
+    <p>Follow step-by-step with expert chefs</p>
+    <span>⭐⭐⭐⭐⭐</span>
+  </div>
+</section>
+
+<section class="plans">
+  <img src="banner2.png" class="plan-bg">
+
+  <div class="plan-box">
+    <div class="plan">
+      <img src="f1.png">
+      <h4>Starter Pack</h4>
+      <p>Free trial, 2 classes included</p>
+    </div>
+
+    <div class="plan">
+      <img src="f2.png">
+      <h4>Monthly Plan</h4>
+      <p>Unlimited classes, $29/month</p>
+    </div>
+
+    <div class="plan">
+      <img src="f3.png">
+      <h4>Annual Plan</h4>
+      <p>Save 20%, $279/year</p>
+    </div>
+  </div>
+</section>
+
+<section class="testimonial">
+  <p>
+    “The classes are easy to follow, and I've learned so many recipes I never
+    thought I could cook at home!” – Sarah L.
+  </p>
+  <p>
+    “I love how interactive it is. The chef answered my questions live, and I
+    nailed my first sushi roll!” – Arjun K.
+  </p>
+
+  <div class="users">
+    <img src="u1.jfif">
+    <img src="u2.jfif">
+    <img src="u3.jfif">
+  </div>
+</section>
+
+<footer class="footer">
+
+  <div class="footer-logo">
+    <img src="logo1.png" alt="My Cooking My Style">
+  </div>
+
+  <div class="footer-col">
+    <h4>Quick Links</h4>
+    <a href="#">Home</a><br>
+    <a href="#">About Us</a><br>
+    <a href="#">Explore Classes</a><br>
+    <a href="#">Pricing</a><br>
+    <a href="#">Testimonials</a><br>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Support</h4>
+    <a href="#">FAQs</a><br>
+    <a href="#">Help Center</a><br>
+    <a href="#">Terms & Conditions</a><br>
+    <a href="#">Privacy Policy</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Get in Touch</h4>
+    <p>Chennai, Guindy</p>
+    <p>+91 38948 27403</p>
+    <p>Nazer003@gmail.com</p>
+  </div>
+
+</footer>
+
+</body>
+</html>

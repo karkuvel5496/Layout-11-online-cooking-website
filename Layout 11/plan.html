@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Plan Page</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #f68b2c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-img {
+  width: 25px;
+  cursor: pointer;
+}
+
+.signin {
+  background: black;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+.page{
+  background:#000;
+  color:#fff;
+  min-height:100vh;
+}
+.container{
+  max-width:100%;
+  margin:auto;
+  padding:20px;
+}
+.hero img{
+  width:100%;
+  border-radius:12px;
+}
+.title{
+  margin:20px 0;
+  font-size:18px;
+  line-height:1.5;
+}
+.highlight{
+  color:#ffd966;
+  font-weight:bold;
+}
+.center{
+  text-align:center;
+}
+.main-btn{
+  background:#ffd966;
+  color:#000;
+  padding:14px 26px;
+  border-radius:30px;
+  display:inline-block;
+  margin:20px 0;
+  font-weight:bold;
+  text-decoration: none;
+}
+.section-title{
+  margin:30px 0 12px;
+  font-size:20px;
+}
+.list li{
+  margin:8px 0;
+}
+.plan{
+  background:#111;
+  padding:20px;
+  border-radius:16px;
+  margin:20px 0;
+}
+.plan h3{
+  margin-bottom:10px;
+}
+.price{
+  font-size:18px;
+  margin-bottom:10px;
+}
+.desc{
+  font-size:14px;
+  color:#ccc;
+  margin-bottom:10px;
+}
+.plan ul{
+  margin-left:18px;
+  margin-bottom:15px;
+}
+.plan ul li{
+  margin:6px 0;
+  font-size:14px;
+}
+.btn{
+  padding:12px;
+  border-radius:25px;
+  text-align:center;
+  font-weight:bold;
+  margin-top:10px;
+}
+.btn.primary{
+  background:linear-gradient(90deg,#4facfe,#a855f7);
+  color:#fff;
+}
+.btn.gold{
+  background:linear-gradient(90deg,#facc15,#f97316);
+  color:#000;
+}
+.btn.white{
+  background:#fff;
+  color:#000;
+}
+
+
+.footer{
+  background:#f6a45c;
+  display:flex;
+  justify-content:space-around;
+  align-items:flex-start;
+  padding:40px 60px;
+  border-radius:25px 25px 0 0;
+  color:white;
+}
+
+.footer-logo img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+}
+NS */
+.footer-col{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.footer-col h4{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.footer-col a{
+  text-decoration:none;
+  color:white;
+  font-size:14px;
+}
+
+.footer-col p{
+  font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo1.png" alt="Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="blogs.html">Blogs</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+    <i class="fa -solid fa-user"></i>
+    <a href="signin.html"><button class="signin">Sign In</button></a>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="container">
+
+    <div class="hero">
+      <img src="Frame 14.png" alt="food">
+    </div>
+
+    <p class="title">
+      The <b>Annual Plan</b> is the most popular choice for passionate learners
+      Who want maximum value at the lowest price 
+      For just <span class="highlight">₹12,999 / $149 per year</span>,
+      you unlock all Premium benefits and save 35%.
+    </p>
+
+    <div class="center">
+      <a href="payment.html" class="main-btn">Try 3 Months for $45</a>
+    </div>
+
+    <h2 class="section-title">Why Join Premium</h2>
+    <ul class="list">
+      <li>Unlimited learning</li>
+      <li>Expert Chefs</li>
+      <li>Interactive Experience</li>
+      <li>Exclusive Recipe Library</li>
+      <li>Certification</li>
+      <li>Private Community Access</li>
+    </ul>
+
+    <h2 class="section-title">Available Plans</h2>
+
+    <div class="plan">
+      <h3>1. Monthly Plan</h3>
+      <p class="price">₹1,499 / $19</p>
+      <p class="desc">Best to try cooking classes.</p>
+      <ul>
+        <li>Unlimited access</li>
+        <li>Live cooking sessions</li>
+        <li>Recipes & ebooks</li>
+      </ul>
+      <div class="btn primary">Try 3 Months for ₹2,999 / $39</div>
+      <div class="btn white">One-Time Payment</div>
+    </div>
+
+    <div class="plan">
+      <h3>2. Quarterly Plan</h3>
+      <p class="price">₹3,999 / $49</p>
+      <ul>
+        <li>Advanced lessons</li>
+        <li>Masterclasses</li>
+        <li>Community access</li>
+      </ul>
+      <div class="btn primary">Try 6 Months for ₹3,999 / $49</div>
+      <div class="btn white">One-Time Payment</div>
+    </div>
+
+    <div class="plan">
+      <h3>3. Annual Plan (Best Value)</h3>
+      <p class="price">₹12,999 / $149 <span class="highlight">(Save 35%)</span></p>
+      <ul>
+        <li>12 months unlimited access</li>
+        <li>All masterclasses</li>
+        <li>Verified certificates</li>
+      </ul>
+      <div class="btn gold">Try 12 Months for ₹12,999 / $149</div>
+      <div class="btn white">One-Time Payment</div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">
+
+  <div class="footer-logo">
+    <img src="logo1.png" alt="My Cooking My Style">
+  </div>
+
+  <div class="footer-col">
+    <h4>Quick Links</h4>
+    <a href="#">Home</a><br>
+    <a href="#">About Us</a><br>
+    <a href="#">Explore Classes</a><br>
+    <a href="#">Pricing</a><br>
+    <a href="#">Testimonials</a><br>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Support</h4>
+    <a href="#">FAQs</a><br>
+    <a href="#">Help Center</a><br>
+    <a href="#">Terms & Conditions</a><br>
+    <a href="#">Privacy Policy</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Get in Touch</h4>
+    <p>Chennai, Guindy</p>
+    <p>+91 38948 27403</p>
+    <p>Nazer003@gmail.com</p>
+  </div>
+
+</footer>
+
+</body>
+</html>

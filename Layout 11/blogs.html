@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blogs Page</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #f68b2c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-img {
+  width: 25px;
+  cursor: pointer;
+}
+
+.signin {
+  background: black;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+
+
+
+.footer{
+  background:#f6a45c;
+  display:flex;
+  justify-content:space-around;
+  align-items:flex-start;
+  padding:40px 60px;
+  border-radius:25px 25px 0 0;
+  color:white;
+}
+
+.footer-logo img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+}
+NS */
+.footer-col{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.footer-col h4{
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.footer-col a{
+  text-decoration:none;
+  color:white;
+  font-size:14px;
+}
+
+.footer-col p{
+  font-size:14px;
+}
+
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .blogs {
+      max-width: 900px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card {
+      padding: 20px;
+      border-radius: 10px;
+      color: #000;
+    }
+
+    .card h2 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      line-height: 1.6;
+    }
+
+    .blue {
+      background: linear-gradient(to right, #dff1ff, #5aa9ff);
+    }
+
+    .purple {
+      background: linear-gradient(to right, #7b3fe4, #e6d9ff);
+    }
+
+    .peach {
+      background: linear-gradient(to right, #f6e7d7, #f2b179);
+    }
+
+    .yellow {
+      background: linear-gradient(to right, #ffe066, #fff3b0);
+    }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo1.png" alt="Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="blogs.html">Blogs</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+    <i class="fa -solid fa-user"></i>
+    <a href="signin.html"><button class="signin">Sign In</button></a>
+  </div>
+</nav>
+<br><br>
+
+  <h1>Blogs</h1>
+
+  <div class="blogs">
+    <div class="card blue">
+      <h2>Why Everyone Should Learn Cooking at Home</h2>
+      <p>
+        Discover how cooking at home not only saves money but also improves
+        health and brings families together. From basic knife skills to
+        creating gourmet meals, learning to cook is a life-changing skill
+        anyone can master.
+      </p>
+    </div>
+
+    <div class="card purple">
+      <h2>10 Easy Recipes Every Beginner Should Start With</h2>
+      <p>
+        If you're new to the kitchen, start with these simple yet delicious
+        recipes. From fluffy omelets to pasta dishes, these recipes will build
+        your confidence and help you fall in love with cooking.
+      </p>
+    </div>
+
+    <div class="card peach">
+      <h2>The Health Benefits of Cooking Your Own Meals</h2>
+      <p>
+        Cooking at home means full control over ingredients, portions, and
+        nutrition. Learn how home-cooked meals can improve your lifestyle,
+        boost immunity, and even support weight management.
+      </p>
+    </div>
+
+    <div class="card yellow">
+      <h2>Exploring World Cuisines from Your Kitchen</h2>
+      <p>
+        Travel the world through flavors! Our cooking classes bring Italian
+        pastas, Indian curries, Chinese stir-fries, and Mexican tacos straight
+        to your plate—all from the comfort of your home.
+      </p>
+    </div>
+  </div><br><br><br>
+
+  <footer class="footer">
+
+  <div class="footer-logo">
+    <img src="logo1.png" alt="My Cooking My Style">
+  </div>
+
+  <div class="footer-col">
+    <h4>Quick Links</h4>
+    <a href="#">Home</a><br>
+    <a href="#">About Us</a><br>
+    <a href="#">Explore Classes</a><br>
+    <a href="#">Pricing</a><br>
+    <a href="#">Testimonials</a><br>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Support</h4>
+    <a href="#">FAQs</a><br>
+    <a href="#">Help Center</a><br>
+    <a href="#">Terms & Conditions</a><br>
+    <a href="#">Privacy Policy</a>
+  </div>
+
+  <div class="footer-col">
+    <h4>Get in Touch</h4>
+    <p>Chennai, Guindy</p>
+    <p>+91 38948 27403</p>
+    <p>Nazer003@gmail.com</p>
+  </div>
+
+</footer>
+
+
+</body>
+</html>
